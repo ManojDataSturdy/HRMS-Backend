@@ -1,0 +1,108 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+*.sql
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node.js / Next.js
+node_modules/
+.next/
+out/
+.nuxt/
+dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Testing
+.coverage
+htmlcov/
+.tox/
+.nox/
+.pytest_cache/
+.hypothesis/
+
+# Misc
+*.log
+*.bak
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Type stubs
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Secrets and credentials
+*.pem
+*.key
+*.pem
+*.key
+service-account*.json
+*.exe
+*.docx
+*.pdf   
+*.xlsx
+*.xls
+*.csv
+*.txt
+
+# Temp / debug scripts
+tmp_*.py
+test_*.py
+check_*.py
+drop_*.py
+find_*.py
+insert_test*.py
+seed_*.py
+list_routes.py
+fetch_test_user.py
+
+# PowerShell fix scripts
+fix_*.ps1
+
+# Pyre type checker
+.pyre_configuration
+.pyre/
+
+

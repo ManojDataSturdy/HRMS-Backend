@@ -1,0 +1,38 @@
+[project]
+name = "ds-crewai-agent-deployment-email-implementation"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "azure-core>=1.38.0",
+    "azure-search-documents>=11.6.0",
+    "azure-storage-blob>=12.20.0",
+    "crewai[azure-ai-inference]>=1.9.3",
+    "faiss-cpu>=1.13.2",
+    "flask>=3.1.2",
+    "flask-cors>=6.0.2",
+    "langchain-community>=0.4.1",
+    "matplotlib>=3.10.8",
+    "openai>=1.83.0",
+    "pandas>=3.0.0",
+    "python-docx>=1.2.0",
+    "python-dotenv>=1.1.1",
+    "requests>=2.32.5",
+    "sqlalchemy>=2.0.46",
+    "supabase>=2.27.3",
+    "pyodbc>=5.1.1",
+    "flask-socketio>=5.6.0",
+    "simple-websocket>=1.1.0",
+    "opencv-python>=4.13.0.92",
+    "pytesseract>=0.3.13",
+    "numpy>=2.4.2",
+    "pillow>=12.1.0",
+    "easyocr>=1.7.2",
+    "python-dateutil>=2.9.0.post0",
+    "pymupdf>=1.24.0",
+    "reportlab>=4.0.0",
+]
+
+[tool.setuptools]
+py-modules = ["app", "app_ui", "assistant", "adaptive_cards", "db_connection", "ingest_handbook", "main", "fetch_test_user"]
